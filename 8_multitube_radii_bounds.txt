@@ -1,0 +1,20 @@
+Tube radius bounds (cm)
+Tube 1: 0.1 to 0.3 cm
+Tube 2: 0.1 to 0.3 cm
+Tube 3: 0.1 to 0.3 cm
+Tube 4: 0.1 to 0.3 cm
+Tube 5: 0.1 to 0.3 cm
+Tube 6: 0.1 to 0.3 cm
+Tube 7: 0.1 to 0.3 cm
+Tube 8: 0.1 to 0.3 cm
+Tube 9: 0.1 to 0.3 cm
+Tube 10: 0.1 to 0.3 cm
+Tube 11: 0.1 to 0.3 cm
+Tube 12: 0.1 to 0.3 cm
+Tube 13: 0.1 to 0.3 cm
+Tube 14: 0.1 to 0.3 cm
+Tube 15: 0.1 to 0.3 cm
+Tube 16: 0.1 to 0.3 cm
+Tube 17: 0.1 to 0.3 cm
+Tube 18: 0.1 to 0.3 cm
+Tube 19: 0.1 to 0.3 cm
