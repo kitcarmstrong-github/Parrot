@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f3f5ef">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' blob:; style-src 'unsafe-inline'; worker-src blob:; img-src data:; media-src blob:; connect-src 'none'">
+<title>Parrot Studio • Grey parrot speech model</title>
+<style>/* STYLE */</style>
+</head>
+<body>
+<svg id="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3M9 22h6"/></symbol>
+<symbol id="open" viewBox="0 0 24 24"><path d="M12 15V3m-5 5 5-5 5 5M4 14v5a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5"/></symbol>
+<symbol id="again" viewBox="0 0 24 24"><path d="M3.5 4v6h6M4 10a8.5 8.5 0 1 1 1.5 7"/></symbol>
+<symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.3"/></symbol>
+<symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v1"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4a1 1 0 0 1 1.6-.86l13 8a1 1 0 0 1 0 1.72l-13 8A1 1 0 0 1 6 20z"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14m8-14v14"/></symbol>
+<symbol id="stop" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" fill="currentColor" rx="2"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+<symbol id="wave" viewBox="0 0 24 24"><path d="M3 10v4m4-8v12m5-15v18m5-15v12m4-8v4"/></symbol>
+</svg>
+<header>
+  <div class="brand"><svg width="39" height="41" viewBox="0 0 39 41" aria-hidden="true">
+    <path d="M2 38V17C2 8 9 2 18 2c5 0 9 2 12 6-6 1-9 5-9 11v4c0 8-8 15-19 15" fill="#145947"/>
+    <path d="M6 28c9-2 10-13 16-16C20 23 16 29 6 28" fill="#a9df83"/>
+    <path d="M27 8c8 1 11 7 9 16l-12-6z" fill="#f5794f"/>
+    <circle cx="21" cy="10" r="3.2" fill="#fff"/><circle cx="22" cy="10" r="1.7" fill="#132f2a"/></svg>
+     Parrot Studio</div>
+  <div class="tools"><span><svg><use href="#lock"/></svg>Audio stays on this device</span>
+    <button id="about"><svg><use href="#info"/></svg>How it works</button>
+  </div>
+</header>
+<main>
+  <section class="capture" aria-label="New recording">
+    <div class="art">
+      <!-- Original African grey portrait, drawn in profile. -->
+      <svg viewBox="0 0 340 230" role="img" aria-label="An African grey parrot with a red tail calling">
+        <defs>
+          <linearGradient id="wing" x2="20%" y2="100%"><stop stop-color="#788e94"/><stop offset="1" stop-color="#445867"/></linearGradient>
+          <linearGradient id="body" x2="80%" y2="80%"><stop stop-color="#b5c9c9"/><stop offset="1" stop-color="#81999e"/></linearGradient>
+        </defs>
+        <g fill="none" stroke="#9cddac" opacity=".15">
+          <circle cx="157" cy="120" r="92"/><circle cx="157" cy="120" r="119"/><circle cx="157" cy="120" r="146"/>
+        </g>
+        <circle cx="157" cy="120" r="91" fill="#235c50"/>
+        <path fill="#f75439" d="M114 142 44 214l50-12 39-40z"/>
+        <path fill="#c4372a" d="m71 205 46-57 12 18-32 38z"/>
+        <path d="M60 204q85-20 204-8" fill="none" stroke="#0d322d" stroke-width="9" stroke-linecap="round"/>
+        <path d="M142 175v17m28-22 4 17" stroke="#8c9c9a" stroke-width="9" stroke-linecap="round"/>
+        <path d="M131 198q3-14 10-4m-1 3q4-12 10-4m14 3q2-14 10-5m-1 5q3-13 11-4" stroke="#cdd8cd" fill="none" stroke-width="5" stroke-linecap="round"/>
+        <path fill="url(#body)" d="M87 169q10-38 40-78c7-9 10-20 15-30 20-37 78-37 91 5l-18 28c-8 17-5 49-19 68-26 34-71 24-109 7"/>
+        <path fill="#c6d3d1" d="M139 69c10-39 55-51 83-23l11 20-15 31c-12 13-34 15-51 5z"/>
+        <path fill="#f6f4e9" d="M176 64c11-17 34-22 46-10l10 17-16 24q-19 6-36-5-11-9-4-26"/>
+        <g stroke="#b6c4be" stroke-width="1.5" stroke-linecap="round"><path d="m181 65 6 1m-7 6 7-1m-6 8 7-3m-1 9 6-5m1 9 3-6m6 8v-6"/></g>
+        <circle cx="201" cy="68" r="10" fill="#f7cb62"/><circle cx="201" cy="68" r="6.4" fill="#152c2b"/><circle cx="203" cy="66" r="2.1" fill="white"/>
+        <path d="M216 87q22 1 30 12c-26 12-35 2-30-12" fill="#182d35"/>
+        <path d="M221 54c26 3 40 19 29 45-7-13-19-15-33-16-6-13-4-21 4-29" fill="#101f27"/>
+        <path d="M220 58q20 3 28 20-12-10-30-11z" fill="#3b5057"/>
+        <path d="M194 111q-5 15-15 6m12 10q-4 14-15 5m19 7q-7 11-14 6m-11 13q8 7 12-4" stroke="#c3d1d0" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <path d="M67 188c26-36 30-70 61-91 16-11 43-6 48 16 5 28-38 66-109 75" fill="url(#wing)"/>
+        <path d="M82 175q29-16 45-43m-27 42q27-16 42-40m-20 33q30-19 34-35" fill="none" stroke="#384f5e" stroke-width="5" stroke-linecap="round"/>
+        <path d="M109 130q5 17 17 6 10 15 21 0 15 11 26-9 11-37-29-40-28 4-35 43" fill="#8299a1"/>
+        <path d="M116 115q0 18 13 10 3 15 16 5 10 10 21-6m-37-22q-5 16 10 12 6 11 17 2" stroke="#adbec3" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <g class="call" fill="none" stroke="#ccf798" stroke-linecap="round" stroke-width="4">
+          <path d="m270 76 11-7M274 89h17m-21 14 11 7"/>
+        </g>
+      </svg>
+    </div>
+    <h1 id="prompt">Say something</h1>
+    <p id="hint">Hear it back as a grey parrot.</p>
+    <div id="meter" hidden><i></i></div>
+    <button id="record"><svg><use href="#mic"/></svg><span>Record a phrase</span></button>
+    <div class="others">
+      <button id="openFile"><svg><use href="#open"/></svg>Open audio</button>
+      <button id="sample"><svg><use href="#again"/></svg>Try sample</button>
+    </div>
+    <input type="file" id="file" accept="audio/*,.wav,.mp3,.m4a,.ogg,.webm" hidden>
+  </section>
+  <section class="viz card">
+    <canvas width="1520" height="880" id="chart" role="img" aria-label="23-section grey parrot airway and graph of the first three formant frequencies"></canvas>
+  </section>
+  <section class="player card" aria-label="Playback">
+    <div class="row">
+      <div class="clip"><strong id="name">Sample phrase</strong><span id="meta" role="status">Preparing audio…</span></div>
+      <div class="toggle" role="group" aria-label="Choose audio playback">
+        <button id="human" aria-pressed="false">Original</button>
+        <button id="bird" aria-pressed="true">Parrot</button>
+        <button id="excitation" aria-pressed="false">Excitation</button>
+      </div>
+      <button id="save" aria-haspopup="dialog"><svg><use href="#down"/></svg>Export</button>
+    </div>
+    <div class="timeline">
+      <button id="playPause" aria-label="Play" title="Play or pause"><svg><use href="#play"/></svg></button>
+      <span id="elapsed">0:00</span>
+      <div class="wave"><canvas id="signal"></canvas><input type="range" min="0" max="1" value="0" step=".001" aria-label="Playback position" id="scrub"></div>
+      <span id="duration">0:00</span>
+    </div>
+  </section>
+  <div id="warning" role="alert" hidden></div>
+</main>
+<dialog id="help">
+  <button class="x" aria-label="Close"><svg><use href="#close"/></svg></button>
+  <h2>How it works</h2>
+  <p>Record up to 30 seconds or open an audio clip. Playback starts as soon as the conversion finishes. Switch between <b>Original</b> and <b>Parrot</b> at any point.</p>
+  <h3>From speech to tube shape</h3>
+  <p>Every 10 ms, Levinson–Durbin estimates a human speech filter from a 40 ms window. The model adjusts five of the 23 tube sections to follow the second and third resonances (F2 and F3). The first resonance (F1) can vary freely.</p>
+  <p>The animated shape is one possible fit. A harmonic source centered near 279 Hz drives voiced frames; generated white noise drives unvoiced frames. No original waveform is mixed into the output. Excitation plays the selected source before it passes through the tube.</p>
+  <p>Drag the waveform to inspect a moment. Export the sound, animation or tube radii. Your recording stays in this tab unless you save it.</p>
+</dialog>
+<dialog id="exports">
+  <button class="x" aria-label="Close"><svg><use href="#close"/></svg></button>
+  <h2>Export parrot voice</h2>
+  <button id="audioOut">Audio <span>WAV</span></button>
+  <button id="videoOut">Animation with audio <span></span></button>
+  <button id="csvOut">Tube radii <span>CSV</span></button>
+  <p id="exportNote"></p>
+</dialog>
+<script id="demo" type="application/octet-stream">__SAMPLE__</script>
+<script type="text/plain" id="engine">/* MODEL */</script>
+<script>/* MAIN */</script>
+</body>
+</html>
